@@ -9,6 +9,8 @@ class MenuFeed
 
   # Item types that name the meal, in the order they should appear in a title.
   PRIMARY_TYPES = ["Entree", "Grab & Go", "Breakfast"]
+  # Stands in for the entree on days without one, e.g. a soup-and-stew day.
+  ENTREE_FALLBACK = "Pre-Pack"
   SKIPPED_TYPES = ["Condiment"]
 
   Item = Data.define(:type, :name)
@@ -27,9 +29,11 @@ class MenuFeed
     end
 
     def summary
+      types = PRIMARY_TYPES
+      types = types.map { it == "Entree" ? ENTREE_FALLBACK : it } if items.none? { it.type == "Entree" }
       primary = items
-        .select { PRIMARY_TYPES.include?(it.type) }
-        .sort_by.with_index { |item, i| [PRIMARY_TYPES.index(item.type), i] }
+        .select { types.include?(it.type) }
+        .sort_by.with_index { |item, i| [types.index(item.type), i] }
       return block_name if primary.empty?
 
       primary.map(&:name).join(" / ")

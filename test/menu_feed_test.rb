@@ -16,6 +16,19 @@ class MenuFeedTest < Minitest::Test
     assert_equal "Chicken Teriyaki w/ Steamed Rice / Turkey and Cheese Wrap", lunch.summary
   end
 
+  def test_summary_falls_back_to_pre_pack_without_an_entree
+    lunch = meal(Date.new(2026, 9, 4), "Lunch")
+
+    assert_equal "Honey BBQ Wings w/ Mac and Cheese / Wowbutter Lunchbox", lunch.summary
+  end
+
+  def test_summary_ignores_pre_pack_with_an_entree
+    items = [MenuFeed::Item.new(type: "Pre-Pack", name: "Soup, Tomato"), MenuFeed::Item.new(type: "Entree", name: "Ciabatta Cheese Melt")]
+    meal = MenuFeed::Meal.new(date: Date.new(2026, 9, 17), block_id: 1, block_name: "Lunch", items:)
+
+    assert_equal "Ciabatta Cheese Melt", meal.summary
+  end
+
   def test_description_omits_condiments
     lunch = meal(Date.new(2026, 9, 2), "Lunch")
 
