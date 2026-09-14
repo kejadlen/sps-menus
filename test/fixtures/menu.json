@@ -1,0 +1,299 @@
+{
+  "physicalLocation": {
+    "name": "McDonald",
+    "physicalLocationLookup": "McDonald"
+  },
+  "menuSchedules": [
+    {
+      "dateInformation": {
+        "dateKey": 20260901,
+        "dateFull": "2026-09-01T00:00:00",
+        "weekNumber": 36,
+        "weekDayName": "Tuesday",
+        "monthDay": 1,
+        "monthName": "September",
+        "weekDay": 3,
+        "monthNumber": 9
+      },
+      "menuBlocks": []
+    },
+    {
+      "dateInformation": {
+        "dateKey": 20260902,
+        "dateFull": "2026-09-02T00:00:00",
+        "weekNumber": 36,
+        "weekDayName": "Wednesday",
+        "monthDay": 2,
+        "monthName": "September",
+        "weekDay": 4,
+        "monthNumber": 9
+      },
+      "menuBlocks": [
+        {
+          "id": 3577,
+          "object": "menuBlock",
+          "blockName": "Breakfast",
+          "scheduledDate": "2026-09-02T00:00:00",
+          "cafeteriaLineList": {
+            "object": "list",
+            "url": "",
+            "hasMore": false,
+            "data": [
+              {
+                "name": "",
+                "id": 0,
+                "object": "cafeteriaLine",
+                "foodItemList": {
+                  "object": "list",
+                  "url": "",
+                  "hasMore": false,
+                  "data": [
+                    {
+                      "item_Type": "Breakfast",
+                      "item_Name": "Croissant, Turkey Sausage",
+                      "block_Name": "Breakfast",
+                      "menu_Block_Date": "2026-09-02T00:00:00"
+                    },
+                    {
+                      "item_Type": "Breakfast",
+                      "item_Name": "Cereal, Cinnamon Chex",
+                      "block_Name": "Breakfast",
+                      "menu_Block_Date": "2026-09-02T00:00:00"
+                    },
+                    {
+                      "item_Type": "Breakfast",
+                      "item_Name": "Cereal, Cinnamon Toast Crunch",
+                      "block_Name": "Breakfast",
+                      "menu_Block_Date": "2026-09-02T00:00:00"
+                    },
+                    {
+                      "item_Type": "Breakfast",
+                      "item_Name": "Cereal, Honey Cheerios",
+                      "block_Name": "Breakfast",
+                      "menu_Block_Date": "2026-09-02T00:00:00"
+                    },
+                    {
+                      "item_Type": "Daily Fruit",
+                      "item_Name": "Pears",
+                      "block_Name": "Breakfast",
+                      "menu_Block_Date": "2026-09-02T00:00:00"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "blackedOut": false,
+          "noScheduleText": null,
+          "orderId": 1
+        },
+        {
+          "id": 3578,
+          "object": "menuBlock",
+          "blockName": "Lunch",
+          "scheduledDate": "2026-09-02T00:00:00",
+          "cafeteriaLineList": {
+            "object": "list",
+            "url": "",
+            "hasMore": false,
+            "data": [
+              {
+                "name": "",
+                "id": 0,
+                "object": "cafeteriaLine",
+                "foodItemList": {
+                  "object": "list",
+                  "url": "",
+                  "hasMore": false,
+                  "data": [
+                    {
+                      "item_Type": "Condiment",
+                      "item_Name": "Ketchup Packet",
+                      "block_Name": "Lunch",
+                      "menu_Block_Date": "2026-09-02T00:00:00"
+                    },
+                    {
+                      "item_Type": "Condiment",
+                      "item_Name": "Mustard Packet",
+                      "block_Name": "Lunch",
+                      "menu_Block_Date": "2026-09-02T00:00:00"
+                    },
+                    {
+                      "item_Type": "Condiment",
+                      "item_Name": "Mayo Packet",
+                      "block_Name": "Lunch",
+                      "menu_Block_Date": "2026-09-02T00:00:00"
+                    },
+                    {
+                      "item_Type": "Condiment",
+                      "item_Name": "Ranch, Packet",
+                      "block_Name": "Lunch",
+                      "menu_Block_Date": "2026-09-02T00:00:00"
+                    },
+                    {
+                      "item_Type": "Daily Vegetable",
+                      "item_Name": "Black Beans",
+                      "block_Name": "Lunch",
+                      "menu_Block_Date": "2026-09-02T00:00:00"
+                    },
+                    {
+                      "item_Type": "Entree",
+                      "item_Name": "Chicken Teriyaki w/ Steamed Rice",
+                      "block_Name": "Lunch",
+                      "menu_Block_Date": "2026-09-02T00:00:00"
+                    },
+                    {
+                      "item_Type": "Grab & Go",
+                      "item_Name": "Turkey and Cheese Wrap",
+                      "block_Name": "Lunch",
+                      "menu_Block_Date": "2026-09-02T00:00:00"
+                    },
+                    {
+                      "item_Type": "Sides",
+                      "item_Name": "Pears",
+                      "block_Name": "Lunch",
+                      "menu_Block_Date": "2026-09-02T00:00:00"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "blackedOut": false,
+          "noScheduleText": null,
+          "orderId": 2
+        }
+      ]
+    },
+    {
+      "dateInformation": {
+        "dateKey": 20260904,
+        "dateFull": "2026-09-04T00:00:00",
+        "weekNumber": 36,
+        "weekDayName": "Friday",
+        "monthDay": 4,
+        "monthName": "September",
+        "weekDay": 6,
+        "monthNumber": 9
+      },
+      "menuBlocks": [
+        {
+          "id": 3577,
+          "object": "menuBlock",
+          "blockName": "Breakfast",
+          "scheduledDate": "2026-09-04T00:00:00",
+          "cafeteriaLineList": {
+            "object": "list",
+            "url": "",
+            "hasMore": false,
+            "data": [
+              {
+                "name": "",
+                "id": 0,
+                "object": "cafeteriaLine",
+                "foodItemList": {
+                  "object": "list",
+                  "url": "",
+                  "hasMore": false,
+                  "data": [
+                    {
+                      "item_Type": "Breakfast",
+                      "item_Name": "Pancake",
+                      "block_Name": "Breakfast",
+                      "menu_Block_Date": "2026-09-04T00:00:00"
+                    },
+                    {
+                      "item_Type": "Breakfast",
+                      "item_Name": "Cereal, Cinnamon Chex",
+                      "block_Name": "Breakfast",
+                      "menu_Block_Date": "2026-09-04T00:00:00"
+                    },
+                    {
+                      "item_Type": "Breakfast",
+                      "item_Name": "Cereal, Cinnamon Toast Crunch",
+                      "block_Name": "Breakfast",
+                      "menu_Block_Date": "2026-09-04T00:00:00"
+                    },
+                    {
+                      "item_Type": "Breakfast",
+                      "item_Name": "Cereal, Honey Cheerios",
+                      "block_Name": "Breakfast",
+                      "menu_Block_Date": "2026-09-04T00:00:00"
+                    },
+                    {
+                      "item_Type": "Condiment",
+                      "item_Name": "Maple Syrup",
+                      "block_Name": "Breakfast",
+                      "menu_Block_Date": "2026-09-04T00:00:00"
+                    },
+                    {
+                      "item_Type": "Daily Fruit",
+                      "item_Name": "Fruit Cup, Fresh Fruit",
+                      "block_Name": "Breakfast",
+                      "menu_Block_Date": "2026-09-04T00:00:00"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "blackedOut": false,
+          "noScheduleText": null,
+          "orderId": 1
+        },
+        {
+          "id": 3578,
+          "object": "menuBlock",
+          "blockName": "Lunch",
+          "scheduledDate": "2026-09-04T00:00:00",
+          "cafeteriaLineList": {
+            "object": "list",
+            "url": "",
+            "hasMore": false,
+            "data": [
+              {
+                "name": "",
+                "id": 0,
+                "object": "cafeteriaLine",
+                "foodItemList": {
+                  "object": "list",
+                  "url": "",
+                  "hasMore": false,
+                  "data": [
+                    {
+                      "item_Type": "Daily Fruit",
+                      "item_Name": "Fruit Cup, Fresh Fruit",
+                      "block_Name": "Lunch",
+                      "menu_Block_Date": "2026-09-04T00:00:00"
+                    },
+                    {
+                      "item_Type": "Daily Vegetable",
+                      "item_Name": "Cucumbers",
+                      "block_Name": "Lunch",
+                      "menu_Block_Date": "2026-09-04T00:00:00"
+                    },
+                    {
+                      "item_Type": "Grab & Go",
+                      "item_Name": "Wowbutter Lunchbox",
+                      "block_Name": "Lunch",
+                      "menu_Block_Date": "2026-09-04T00:00:00"
+                    },
+                    {
+                      "item_Type": "Pre-Pack",
+                      "item_Name": "Honey BBQ Wings w/ Mac and Cheese",
+                      "block_Name": "Lunch",
+                      "menu_Block_Date": "2026-09-04T00:00:00"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "blackedOut": false,
+          "noScheduleText": null,
+          "orderId": 2
+        }
+      ]
+    }
+  ]
+}
